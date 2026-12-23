@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="170" viewBox="0 0 450 170" role="img" aria-labelledby="t d">
+<title id="t">FoldLine</title><desc id="d">PDF tools that work locally. Edit, organize, OCR &amp; protect.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101424"/><stop offset="1" stop-color="#18142B"/></linearGradient><radialGradient id="glow"><stop stop-color="#C9B2FF" stop-opacity=".18"/><stop offset="1" stop-color="#C9B2FF" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="450" height="170" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="450" height="170" fill="url(#bg)"/><circle cx="365" cy="77" r="113" fill="url(#glow)"/><path d="M298 170L450 18M323 170L450 43M348 170L450 68" stroke="#C9B2FF" stroke-opacity=".045"/><rect width="4" height="170" fill="#C9B2FF" opacity=".86"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="22" y="42" font-size="27" font-weight="700" fill="#F5F4FF">FoldLine</text>
+<text x="22" y="71" font-size="15.5" fill="#BEBED4">PDF tools that work locally.</text><text x="22" y="92" font-size="15.5" fill="#BEBED4">Edit, organize, OCR &amp; protect.</text></g>
+<g transform="translate(325 36)" color="#C9B2FF"><rect x="27" y="8" width="58" height="75" rx="7" fill="#12162A" stroke="currentColor" stroke-width="2"/><path d="M67 8v18h18M43 43h27M43 54h22M43 65h27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 25H9v75h58v-8" stroke="currentColor" stroke-opacity=".5" fill="none" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M22 116h406" stroke="#75708F" stroke-opacity=".28"/><text x="22" y="141" font-family="monospace" font-size="10.5" font-weight="bold" letter-spacing=".3" fill="#C9B2FF">REACT / TYPESCRIPT / WEBASSEMBLY</text><path d="M416 140h12v-12M428 128l-15 15" fill="none" stroke="#C9B2FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x=".75" y=".75" width="448.5" height="168.5" rx="13" fill="none" stroke="#C9B2FF" stroke-opacity=".37" stroke-width="1.5"/>
+</svg>

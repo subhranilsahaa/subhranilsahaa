@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="170" viewBox="0 0 450 170" role="img" aria-labelledby="t d">
+<title id="t">Frame</title><desc id="d">Local-first photo, video &amp; audio editing in the browser.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101424"/><stop offset="1" stop-color="#18142B"/></linearGradient><radialGradient id="glow"><stop stop-color="#90C3FF" stop-opacity=".18"/><stop offset="1" stop-color="#90C3FF" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="450" height="170" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="450" height="170" fill="url(#bg)"/><circle cx="365" cy="77" r="113" fill="url(#glow)"/><path d="M298 170L450 18M323 170L450 43M348 170L450 68" stroke="#90C3FF" stroke-opacity=".045"/><rect width="4" height="170" fill="#90C3FF" opacity=".86"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="22" y="42" font-size="27" font-weight="700" fill="#F5F4FF">Frame</text>
+<text x="22" y="71" font-size="15.5" fill="#BEBED4">Local-first photo, video &amp;</text><text x="22" y="92" font-size="15.5" fill="#BEBED4">audio editing in the browser.</text></g>
+<g transform="translate(325 36)" color="#90C3FF"><rect x="4" y="12" width="94" height="65" rx="7" fill="#12162A" stroke="currentColor" stroke-width="2"/><path d="M15 27h72M15 64h72M30 13v13M71 13v13" stroke="currentColor" stroke-opacity=".5" fill="none"/><path d="M45 34l19 12-19 12Z" fill="currentColor"/><rect x="9" y="85" width="30" height="8" rx="2" fill="currentColor" opacity=".55"/><rect x="43" y="85" width="39" height="8" rx="2" fill="currentColor" opacity=".8"/></g>
+<path d="M22 116h406" stroke="#75708F" stroke-opacity=".28"/><text x="22" y="141" font-family="monospace" font-size="10.5" font-weight="bold" letter-spacing=".3" fill="#90C3FF">REACT / FFMPEG.WASM / WEB CODECS</text><path d="M416 140h12v-12M428 128l-15 15" fill="none" stroke="#90C3FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x=".75" y=".75" width="448.5" height="168.5" rx="13" fill="none" stroke="#90C3FF" stroke-opacity=".37" stroke-width="1.5"/>
+</svg>
