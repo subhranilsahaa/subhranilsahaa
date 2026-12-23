@@ -1,3 +1,50 @@
+<div align="center">
+
+# Subhranil Saha
+
+**Information Technology Student · Aspiring Developer · Builder**
+
+`Kolkata, India` · `Learning by building`
+
+<br />
+
+![Focus](https://img.shields.io/badge/Focus-Software%20%26%20AI-9F8FEF?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Always%20learning-9F8FEF?style=flat-square)
+
+</div>
+
+---
+
+### About me
+
+I'm a first-year Information Technology student interested in building useful software with thoughtful design. I enjoy exploring how technology can solve everyday problems, making things simpler, and learning through experimentation.
+
+### What I'm exploring
+
+| Area | Interest |
+| :--- | :--- |
+| **Development** | Web experiences, software development and automation |
+| **Artificial intelligence** | Emotion-aware systems and practical AI applications |
+| **Digital privacy** | Document tools, metadata and privacy-conscious workflows |
+| **Design** | Minimal interfaces and thoughtful user experiences |
+
+### Current work
+
+- **Frame** — Local-first browser editor for photos, videos and audio, with on-device media processing.
+- **Hushfile** — Exploring privacy-focused document utilities.
+- **Emotion AI** — Exploring how AI can understand and distinguish human emotions.
+
+### Currently learning
+
+- Programming fundamentals and problem-solving
+- Software development and version control
+- Building, testing and improving real-world projects
+
+---
+
+<details>
+<summary><strong>Frame — Project documentation</strong></summary>
+
 # Frame Local Media Editor
 
 Local-first browser photo, video, and audio editor built with React 19, Vite, Tailwind 4, WebCodecs / Canvas, FFmpeg.wasm, and IndexedDB (Dexie). All media processing and exports stay completely on the user's device.
@@ -58,3 +105,13 @@ Also note that `public/ffmpeg/{st,mt}/ffmpeg-core.wasm` are ~31 MB each, so veri
 
 - `src/ui/**` communicates strictly through `@api` (`src/api/`), React, Tailwind, and `lucide-react`.
 - Verified continuously via `npm run check:boundaries` and `docs/UI_CONTRACT.md`.
+
+</details>
+
+---
+
+<div align="center">
+
+*Build intentionally. Stay curious. Keep learning.*
+
+</div>
