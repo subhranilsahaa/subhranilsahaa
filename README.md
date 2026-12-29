@@ -18,18 +18,17 @@ I build practical software for the web and Android — from offline-first produc
   <a href="https://github.com/subhranilsahaa/hushfile"><img width="48%" src="./profile-assets/hushfile.svg" alt="Hushfile — Privacy-focused document tools. Inspect &amp; clean selected metadata." /></a>
   <a href="https://github.com/subhranilsahaa/VectorLab"><img width="48%" src="./profile-assets/vectorlab.svg" alt="VectorLab — Interactive math visualization. Algebra &amp; calculus, step by step." /></a>
 
+  <br />
+  <a href="https://github.com/subhranilsahaa/covered"><img width="48%" src="./profile-assets/backrow.svg" alt="Backrow — Your academic workspace. Syllabus, resources &amp; progress." /></a>
+  <a href="https://github.com/subhranilsahaa/elsewhere"><img width="48%" src="./profile-assets/elsewhere.svg" alt="Elsewhere — AI character conversations. Personas &amp; continuity." /></a>
+  <br />
+  <a href="https://github.com/subhranilsahaa/calcora"><img width="48%" src="./profile-assets/calcora.svg" alt="Calcora — Offline scientific calculator. Graphing, CAS &amp; matrices." /></a>
+  <a href="https://ember.subhranilsaha.workers.dev/"><img width="48%" src="./profile-assets/ember.svg" alt="Ember — One-time encrypted sharing. Messages &amp; file links." /></a>
+  <br />
+  <a href="https://classlog-five.vercel.app/"><img width="48%" src="./profile-assets/classlog.svg" alt="Classlog — Student attendance tracker. Daily records &amp; goals." /></a>
+  <img width="48%" src="./profile-assets/rift-archive.svg" alt="Rift Archive — Android archive manager. Offline-first • in development." />
+
 </div>
-
-## More recent projects
-
-| Project | What it does | Links |
-| :--- | :--- | :--- |
-| **Backrow** | Academic workspace for MAKAUT students with syllabus progress, study resources and exam preparation; formerly Covered. | [Open](https://backrow.site/) · [Code](https://github.com/subhranilsahaa/covered) |
-| **Elsewhere** | AI character roleplay platform with configurable personas, conversation continuity and model-provider integrations. | [Open](https://elsewhere.subhranilsaha.workers.dev/) · [Code](https://github.com/subhranilsahaa/elsewhere) |
-| **Calcora** | Offline Android scientific calculator with graphing, symbolic algebra, matrices, statistics and a math notebook. | [Code](https://github.com/subhranilsahaa/calcora) |
-| **Ember** | One-time encrypted file and message sharing with client-side encryption and expiring access. | [Open](https://ember.subhranilsaha.workers.dev/) |
-| **Classlog** | Mobile-first attendance tracker for students with attendance records, targets and semester planning. | [Open](https://classlog-five.vercel.app/) |
-| **Rift Archive** | Offline-first Android file manager and multi-format archiver with a Kotlin UI, Rust core and optional Shizuku access (in development). | In development |
 
 **Portfolio:** [Explore all my projects](https://portfolio.subhranilsaha.workers.dev/)
 
