@@ -2,9 +2,9 @@
 
 <img width="100%" src="./profile-assets/hero.svg" alt="Subhranil Saha — Building the tools I wish existed." />
 
-**IT student · Web developer · Local-first software enthusiast**
+**IT student · Web & Android developer · Privacy-first software builder**
 
-I build practical browser-based tools with an eye for privacy, performance, and design.
+I build practical software for the web and Android — from offline-first productivity tools and interactive mathematics to academic workspaces and AI applications.
 
 </div>
 
@@ -20,11 +20,24 @@ I build practical browser-based tools with an eye for privacy, performance, and 
 
 </div>
 
+## More recent projects
+
+| Project | What it does | Links |
+| :--- | :--- | :--- |
+| **Backrow** | Academic workspace for MAKAUT students with syllabus progress, study resources and exam preparation; formerly Covered. | [Open](https://backrow.site/) · [Code](https://github.com/subhranilsahaa/covered) |
+| **Elsewhere** | AI character roleplay platform with configurable personas, conversation continuity and model-provider integrations. | [Open](https://elsewhere.subhranilsaha.workers.dev/) · [Code](https://github.com/subhranilsahaa/elsewhere) |
+| **Calcora** | Offline Android scientific calculator with graphing, symbolic algebra, matrices, statistics and a math notebook. | [Code](https://github.com/subhranilsahaa/calcora) |
+| **Ember** | One-time encrypted file and message sharing with client-side encryption and expiring access. | [Open](https://ember.subhranilsaha.workers.dev/) |
+| **Classlog** | Mobile-first attendance tracker for students with attendance records, targets and semester planning. | [Open](https://classlog-five.vercel.app/) |
+| **Rift Archive** | Offline-first Android file manager and multi-format archiver with a Kotlin UI, Rust core and optional Shizuku access (in development). | In development |
+
+**Portfolio:** [Explore all my projects](https://portfolio.subhranilsaha.workers.dev/)
+
 ## Built with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,git,github&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,kotlin,rust,postgres,cloudflare,git,github&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Kotlin, Rust, PostgreSQL, Cloudflare, Git and GitHub" />
 
 </div>
 
